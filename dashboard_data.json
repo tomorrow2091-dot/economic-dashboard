@@ -1,7 +1,7 @@
 {
   "version": "2.2",
-  "last_updated": "2026-12-19T08:06:05.431888",
-  "last_updated_display": "2026년 12월 19일 08:06 KST",
+  "last_updated": "2026-12-19T11:12:53.809451",
+  "last_updated_display": "2026년 12월 19일 11:12 KST",
   "year": 2025,
   "data_source": "GitHub 실시간 연동 (폴백 데이터 포함)",
   "market_status": {
@@ -135,7 +135,7 @@
       "price": 337.76,
       "change": 9.03,
       "change_percent": "2.7469",
-      "volume": 146098023,
+      "volume": 144434628,
       "market_cap": 3.5
     },
     "MSFT": {
@@ -144,7 +144,7 @@
       "price": 452.15,
       "change": 12.95,
       "change_percent": "2.9485",
-      "volume": 62648072,
+      "volume": 61846499,
       "market_cap": 3.1
     },
     "GOOGL": {
@@ -153,7 +153,7 @@
       "price": 282.49,
       "change": 2.57,
       "change_percent": "0.9181",
-      "volume": 59287135,
+      "volume": 56945543,
       "market_cap": 2.1
     },
     "AMZN": {
@@ -162,7 +162,7 @@
       "price": 264.38,
       "change": 4.95,
       "change_percent": "1.9080",
-      "volume": 89604060,
+      "volume": 89055204,
       "market_cap": 1.8
     },
     "NVDA": {
@@ -171,7 +171,7 @@
       "price": 141.22,
       "change": 3.45,
       "change_percent": "2.5042",
-      "volume": 377011144,
+      "volume": 373800643,
       "market_cap": 1.7
     },
     "TSLA": {
@@ -180,7 +180,7 @@
       "price": 393.33,
       "change": 17.3,
       "change_percent": "4.6007",
-      "volume": 57208512,
+      "volume": 56641670,
       "market_cap": 0.8
     },
     "META": {
@@ -189,7 +189,7 @@
       "price": 712.46,
       "change": 8.66,
       "change_percent": "1.2305",
-      "volume": 19660413,
+      "volume": 19519981,
       "market_cap": 1.3
     },
     "BRK-B": {
@@ -198,7 +198,7 @@
       "price": 576.17,
       "change": 9.55,
       "change_percent": "1.6854",
-      "volume": 24629916,
+      "volume": 24133041,
       "market_cap": 0.9
     },
     "UNH": {
@@ -207,7 +207,7 @@
       "price": 347.28,
       "change": -1.88,
       "change_percent": "-0.5384",
-      "volume": 8593065,
+      "volume": 8149192,
       "market_cap": 0.5
     },
     "JNJ": {
@@ -216,7 +216,7 @@
       "price": 254.11,
       "change": 1.19,
       "change_percent": "0.4705",
-      "volume": 16457285,
+      "volume": 15523575,
       "market_cap": 0.4
     }
   },
@@ -370,44 +370,44 @@
     "BTC": {
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 45679,
-      "change_24h": 0.51,
-      "market_cap": 919228730258.4437
+      "price": 47107,
+      "change_24h": 4.8,
+      "market_cap": 947133267631.3654
     },
     "ETH": {
       "symbol": "ETH",
       "name": "Ethereum",
-      "price": 1516.27,
-      "change_24h": 3.53,
-      "market_cap": 185600887438.2394
+      "price": 1563.87,
+      "change_24h": 8.44,
+      "market_cap": 191112004378.95477
     },
     "BNB": {
       "symbol": "BNB",
       "name": "BNB",
-      "price": 442.05,
-      "change_24h": 0.35,
-      "market_cap": 58134183865.37086
+      "price": 452.92,
+      "change_24h": 3.86,
+      "market_cap": 59498361691.41439
     },
     "ADA": {
       "symbol": "ADA",
       "name": "Cardano",
-      "price": 0.13013,
-      "change_24h": 1.19,
-      "market_cap": 4893874491.504423
+      "price": 0.1345,
+      "change_24h": 3.94,
+      "market_cap": 5055997822.195962
     },
     "SOL": {
       "symbol": "SOL",
       "name": "Solana",
-      "price": 57.58,
-      "change_24h": 0.9,
-      "market_cap": 34313279963.015923
+      "price": 59.77,
+      "change_24h": 6.99,
+      "market_cap": 35517332503.92351
     },
     "XRP": {
       "symbol": "XRP",
       "name": "XRP",
-      "price": 0.768935,
-      "change_24h": -0.45,
-      "market_cap": 49029538897.783966
+      "price": 0.792698,
+      "change_24h": 3.29,
+      "market_cap": 50501538329.24558
     }
   },
   "real_estate": {
