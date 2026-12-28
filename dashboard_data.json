@@ -1,7 +1,7 @@
 {
   "version": "2.2",
-  "last_updated": "2026-12-28T08:56:40.178217",
-  "last_updated_display": "2026년 12월 28일 08:56 KST",
+  "last_updated": "2026-12-28T14:50:13.091104",
+  "last_updated_display": "2026년 12월 28일 14:50 KST",
   "year": 2025,
   "data_source": "GitHub 실시간 연동 (폴백 데이터 포함)",
   "market_status": {
@@ -370,44 +370,44 @@
     "BTC": {
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 49238,
-      "change_24h": -0.08,
-      "market_cap": 990648456297.0149
+      "price": 48366,
+      "change_24h": -1.76,
+      "market_cap": 972789647845.9019
     },
     "ETH": {
       "symbol": "ETH",
       "name": "Ethereum",
-      "price": 1577.13,
-      "change_24h": -0.02,
-      "market_cap": 192932936826.5894
+      "price": 1555.97,
+      "change_24h": -1.4,
+      "market_cap": 190363259502.81113
     },
     "BNB": {
       "symbol": "BNB",
       "name": "BNB",
-      "price": 464.05,
-      "change_24h": -0.52,
-      "market_cap": 61025051651.24388
+      "price": 459.15,
+      "change_24h": -1.81,
+      "market_cap": 60381567091.64595
     },
     "ADA": {
       "symbol": "ADA",
       "name": "Cardano",
-      "price": 0.123898,
-      "change_24h": -2.45,
-      "market_cap": 4660548149.022792
+      "price": 0.123867,
+      "change_24h": -2.08,
+      "market_cap": 4660058496.770213
     },
     "SOL": {
       "symbol": "SOL",
       "name": "Solana",
-      "price": 59.77,
-      "change_24h": -0.23,
-      "market_cap": 35654744907.80607
+      "price": 59.14,
+      "change_24h": -1.36,
+      "market_cap": 35291752664.17591
     },
     "XRP": {
       "symbol": "XRP",
       "name": "XRP",
-      "price": 0.789415,
-      "change_24h": -1.82,
-      "market_cap": 50323052563.771935
+      "price": 0.779514,
+      "change_24h": -2.81,
+      "market_cap": 49691380274.18343
     }
   },
   "real_estate": {
