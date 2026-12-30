@@ -1,7 +1,7 @@
 {
   "version": "2.2",
-  "last_updated": "2026-12-30T18:55:41.531146",
-  "last_updated_display": "2026년 12월 30일 18:55 KST",
+  "last_updated": "2026-12-31T02:30:40.352036",
+  "last_updated_display": "2026년 12월 31일 02:30 KST",
   "year": 2025,
   "data_source": "GitHub 실시간 연동 (폴백 데이터 포함)",
   "market_status": {
@@ -144,7 +144,7 @@
       "price": 461.84,
       "change": -1.89,
       "change_percent": "-0.4076",
-      "volume": 11614750,
+      "volume": 11755451,
       "market_cap": 3.1
     },
     "GOOGL": {
@@ -162,7 +162,7 @@
       "price": 273.99,
       "change": -0.05,
       "change_percent": "-0.0182",
-      "volume": 18298741,
+      "volume": 18787226,
       "market_cap": 1.8
     },
     "NVDA": {
@@ -198,7 +198,7 @@
       "price": 590.88,
       "change": 1.69,
       "change_percent": "0.2868",
-      "volume": 2269031,
+      "volume": 2315946,
       "market_cap": 0.9
     },
     "UNH": {
@@ -207,7 +207,7 @@
       "price": 353.85,
       "change": -1.36,
       "change_percent": "-0.3829",
-      "volume": 3421656,
+      "volume": 3428577,
       "market_cap": 0.5
     },
     "JNJ": {
@@ -216,7 +216,7 @@
       "price": 259.8,
       "change": 0.67,
       "change_percent": "0.2586",
-      "volume": 3612419,
+      "volume": 4444971,
       "market_cap": 0.4
     }
   },
@@ -370,44 +370,44 @@
     "BTC": {
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 48638,
-      "change_24h": -0.04,
-      "market_cap": 978444103854.8827
+      "price": 48633,
+      "change_24h": 1.06,
+      "market_cap": 978712256311.5797
     },
     "ETH": {
       "symbol": "ETH",
       "name": "Ethereum",
-      "price": 1573.69,
-      "change_24h": 0.98,
-      "market_cap": 192486111423.24112
+      "price": 1567.1,
+      "change_24h": 1.69,
+      "market_cap": 191730865541.8421
     },
     "BNB": {
       "symbol": "BNB",
       "name": "BNB",
-      "price": 459.83,
-      "change_24h": -0.55,
-      "market_cap": 60459178715.44051
+      "price": 457.32,
+      "change_24h": -0.2,
+      "market_cap": 60146714298.77627
     },
     "ADA": {
       "symbol": "ADA",
       "name": "Cardano",
-      "price": 0.124547,
-      "change_24h": 0.58,
-      "market_cap": 4685180703.393592
+      "price": 0.124089,
+      "change_24h": 0.96,
+      "market_cap": 4666971957.099693
     },
     "SOL": {
       "symbol": "SOL",
       "name": "Solana",
-      "price": 60.25,
-      "change_24h": 0.72,
-      "market_cap": 35962992987.4209
+      "price": 59.39,
+      "change_24h": -0.31,
+      "market_cap": 35446429616.046196
     },
     "XRP": {
       "symbol": "XRP",
       "name": "XRP",
-      "price": 0.755442,
-      "change_24h": -0.72,
-      "market_cap": 48148074741.55119
+      "price": 0.745765,
+      "change_24h": -0.53,
+      "market_cap": 47547494178.95671
     }
   },
   "real_estate": {
