@@ -1,7 +1,7 @@
 {
   "version": "2.2",
-  "last_updated": "2027-01-01T04:02:05.956422",
-  "last_updated_display": "2027년 01월 01일 04:02 KST",
+  "last_updated": "2027-01-01T09:38:19.190474",
+  "last_updated_display": "2027년 01월 01일 09:38 KST",
   "year": 2025,
   "data_source": "GitHub 실시간 연동 (폴백 데이터 포함)",
   "market_status": {
@@ -132,91 +132,91 @@
     "AAPL": {
       "symbol": "AAPL",
       "name": "Apple Inc.",
-      "price": 339.98,
-      "change": -3.42,
-      "change_percent": "-0.9959",
-      "volume": 27782067,
+      "price": 337.33,
+      "change": -2.65,
+      "change_percent": "-0.7795",
+      "volume": 26198853,
       "market_cap": 3.5
     },
     "MSFT": {
       "symbol": "MSFT",
       "name": "Microsoft Corp.",
-      "price": 462.17,
-      "change": 0.33,
-      "change_percent": "0.0715",
-      "volume": 15205491,
+      "price": 457.31,
+      "change": -4.86,
+      "change_percent": "-1.0516",
+      "volume": 14269801,
       "market_cap": 3.1
     },
     "GOOGL": {
       "symbol": "GOOGL",
       "name": "Alphabet Inc.",
-      "price": 282.05,
-      "change": -3.5,
-      "change_percent": "-1.2257",
-      "volume": 21213189,
+      "price": 281.25,
+      "change": -0.8,
+      "change_percent": "-0.2836",
+      "volume": 20480246,
       "market_cap": 2.1
     },
     "AMZN": {
       "symbol": "AMZN",
       "name": "Amazon.com Inc.",
-      "price": 271.84,
-      "change": -2.15,
-      "change_percent": "-0.7847",
-      "volume": 25280626,
+      "price": 270.02,
+      "change": -1.82,
+      "change_percent": "-0.6695",
+      "volume": 24479210,
       "market_cap": 1.8
     },
     "NVDA": {
       "symbol": "NVDA",
       "name": "NVIDIA Corp.",
-      "price": 136.67,
-      "change": -3.44,
-      "change_percent": "-2.4552",
-      "volume": 158078705,
+      "price": 134.85,
+      "change": -1.82,
+      "change_percent": "-1.3317",
+      "volume": 139552062,
       "market_cap": 1.7
     },
     "TSLA": {
       "symbol": "TSLA",
       "name": "Tesla Inc.",
-      "price": 387.54,
-      "change": 3.3,
-      "change_percent": "0.8588",
-      "volume": 19728872,
+      "price": 389.99,
+      "change": 2.45,
+      "change_percent": "0.6322",
+      "volume": 24006021,
       "market_cap": 0.8
     },
     "META": {
       "symbol": "META",
       "name": "Meta Platforms Inc.",
-      "price": 705.19,
-      "change": -16.88,
-      "change_percent": "-2.3377",
-      "volume": 11641614,
+      "price": 703.13,
+      "change": -2.06,
+      "change_percent": "-0.2921",
+      "volume": 13316760,
       "market_cap": 1.3
     },
     "BRK-B": {
       "symbol": "BRK-B",
       "name": "Berkshire Hathaway",
-      "price": 591.36,
-      "change": 0.48,
-      "change_percent": "0.0812",
-      "volume": 3013447,
+      "price": 587.01,
+      "change": -4.35,
+      "change_percent": "-0.7356",
+      "volume": 3373868,
       "market_cap": 0.9
     },
     "UNH": {
       "symbol": "UNH",
       "name": "UnitedHealth Group",
-      "price": 349.5,
-      "change": -4.35,
-      "change_percent": "-1.2293",
-      "volume": 3222359,
+      "price": 350.1,
+      "change": 0.6,
+      "change_percent": "0.1717",
+      "volume": 3536578,
       "market_cap": 0.5
     },
     "JNJ": {
       "symbol": "JNJ",
       "name": "Johnson & Johnson",
-      "price": 257.93,
-      "change": -1.87,
-      "change_percent": "-0.7198",
-      "volume": 3737633,
+      "price": 257.09,
+      "change": -0.84,
+      "change_percent": "-0.3257",
+      "volume": 4497175,
       "market_cap": 0.4
     }
   },
@@ -370,44 +370,44 @@
     "BTC": {
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 49150,
-      "change_24h": 1.79,
-      "market_cap": 989115457339.6731
+      "price": 49356,
+      "change_24h": -2.61,
+      "market_cap": 993145679622.5361
     },
     "ETH": {
       "symbol": "ETH",
       "name": "Ethereum",
-      "price": 1580.76,
-      "change_24h": 1.37,
-      "market_cap": 193498004788.57037
+      "price": 1598.29,
+      "change_24h": -1.36,
+      "market_cap": 195532628237.17313
     },
     "BNB": {
       "symbol": "BNB",
       "name": "BNB",
-      "price": 460.9,
-      "change_24h": 1.23,
-      "market_cap": 60618834781.391815
+      "price": 463.65,
+      "change_24h": -0.74,
+      "market_cap": 60962001599.07992
     },
     "ADA": {
       "symbol": "ADA",
       "name": "Cardano",
-      "price": 0.123292,
-      "change_24h": 0.66,
-      "market_cap": 4640155461.36302
+      "price": 0.124295,
+      "change_24h": -3.03,
+      "market_cap": 4674860943.548393
     },
     "SOL": {
       "symbol": "SOL",
       "name": "Solana",
-      "price": 59.18,
-      "change_24h": 0.89,
-      "market_cap": 35322657235.31963
+      "price": 59.89,
+      "change_24h": -1.85,
+      "market_cap": 35745218079.941795
     },
     "XRP": {
       "symbol": "XRP",
       "name": "XRP",
-      "price": 0.736512,
-      "change_24h": -0.88,
-      "market_cap": 46948509025.55889
+      "price": 0.740999,
+      "change_24h": -2.86,
+      "market_cap": 47232722066.36485
     }
   },
   "real_estate": {
